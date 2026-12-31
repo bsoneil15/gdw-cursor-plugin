@@ -6,7 +6,7 @@ Not affiliated with the NFL. Not live scores, odds, or picks.
 
 ## Tools
 
-- `get_week_board`: Full public board for one NFL week (regular season weeks 1 to 18).
+- `get_week_board`: Full public board for one NFL week (regular season weeks 1 to 18, or playoff rounds 19 to 22 once those games are on the schedule).
 - `get_game`: One game, by team code or game id.
 - `get_flags`: Games whose call is FLAG or WATCH.
 - `get_report_card`: A published Sideline report card, the same cards as /report-cards.
